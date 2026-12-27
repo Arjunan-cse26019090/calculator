@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:28/12/2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,10 +18,52 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+<div class="calculator">
 
+    <div class="calculator-header">
+        <h1>Calculator</h1>
+        <p>Simple & Smart Calculation</p>
+    </div>
+
+    <input type="text" id="display" value="0" readonly>
+
+    <div class="buttons">
+
+        <button class="clear" data-action="clear">AC</button>
+        <button class="delete" data-action="delete">DEL</button>
+        <button class="operator" data-action="percent">%</button>
+        <button class="operator" data-value="/">÷</button>
+
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button class="operator" data-value="*">×</button>
+
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button class="operator" data-value="-">−</button>
+
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button class="operator" data-value="+">+</button>
+
+        <button data-action="decimal">.</button>
+        <button data-value="0">0</button>
+        <button class="operator equal" data-action="calculate">=</button>
+
+    </div>
+
+    <div class="footer">
+        POWERED BY JAVASCRIPT
+    </div>
+
+</div>
 
 
 ## OUTPUT
+<img width="1051" height="648" alt="Screenshot 2026-12-28 011414" src="https://github.com/user-attachments/assets/fbe49a71-0e71-4237-bc90-388953c71e77" />
 
 
 ## RESULT
